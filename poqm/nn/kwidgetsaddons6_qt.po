@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-02-28 03:44+0000\n"
-"PO-Revision-Date: 2026-08-02 11:03+0200\n"
+"PO-Revision-Date: 2026-12-15 19:56+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
 "Language: nn\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
@@ -1639,15 +1639,14 @@ msgid "Requested Font"
 msgstr "Ønskt skrift"
 
 #: kfontchooser.cpp:194
-#, fuzzy
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
-msgstr "&Finn"
+msgstr "Finn"
 
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "Inga skrift i samsvar med søket"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
@@ -1727,7 +1726,6 @@ msgid "Font:"
 msgstr "Skrift:"
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "Søk …"
